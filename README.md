@@ -38,9 +38,10 @@ Romanian businesses.
 **AI-powered call analysis** — built for the industry I work in every day. Supervisors used to sample
 calls by hand; Dialyx transcribes all of them and surfaces the ones worth a human's attention.
 
-- Automated transcription and sentiment analysis over a queue of **500+ calls/day**
+- Multi-provider transcription, sentiment and call-quality scoring over a queue of **500+ calls/day**
+- Automatic compliance checks and coaching suggestions for agents
 - On our own internal review workflow, it cut manual review time by roughly **two thirds**
-- **Stack:** TypeScript · Next.js · Prisma · PostgreSQL · Whisper · ElevenLabs · Tailwind · shadcn/ui
+- **Stack:** TypeScript · Next.js · Prisma · PostgreSQL · WhisperX · ElevenLabs · Gemini · Tailwind · shadcn/ui
 
 > Dialyx is closed source. Happy to walk through the architecture on a call.
 
@@ -52,8 +53,9 @@ Things you can actually open and read:
 
 | Project | What it is |
 | --- | --- |
-| **[agentscan](https://github.com/SimaAlexandru99/agentscan)** <br/> `TypeScript` · `MIT` | A deterministic CLI that inventories agent skills, hooks and MCP servers against your `package.json`. Report-only by design — it tells you what you have, it never edits your project. |
+| **[agentscan](https://github.com/SimaAlexandru99/agentscan)** <br/> `TypeScript` · `MIT` | An offline linter for agent config: hooks whose scripts are gone, MCP servers and skills that disagree with what's on disk. 160+ checks across Claude Code, Cursor, Windsurf, Copilot CLI and more — no network, never writes to your project. Try it: `npx @chimix/agentscan@latest` |
 | **[rhf-tanstack-form-skill](https://github.com/SimaAlexandru99/rhf-tanstack-form-skill)** <br/> `MIT` | An agent skill that migrates forms between React Hook Form and TanStack Form. Published on skills.sh. |
+| **[sidekick-cohost](https://github.com/SimaAlexandru99/sidekick-cohost)** <br/> `JavaScript` · `MIT` | A Twitch co-host bot built for the Codex × TwitchCon Hackathon: speaks chat and live events with ElevenLabs TTS, shows them in an OBS overlay, and answers `!ask` / `!recap` with OpenAI. |
 | **[next-bun-client-hook-repro](https://github.com/SimaAlexandru99/next-bun-client-hook-repro)** <br/> `TypeScript` | Minimal repro: `bun --bun next build` logs `CLIENT_HOOK_DYNAMIC` on Cache Components while Node stays silent — and both exit 0. |
 
 → [All my public repositories](https://github.com/SimaAlexandru99?tab=repositories)
@@ -78,7 +80,7 @@ Things you can actually open and read:
 
 ### AI & Automation
 
-`OpenAI` &nbsp; `Whisper` &nbsp; `ElevenLabs` &nbsp; `MCP` &nbsp; `Agent skills` &nbsp; `Python scripting`
+`OpenAI` &nbsp; `Gemini` &nbsp; `Whisper` &nbsp; `ElevenLabs` &nbsp; `MCP` &nbsp; `Agent skills` &nbsp; `Python scripting`
 
 ### Tools & DevOps
 
@@ -112,6 +114,7 @@ I take on projects involving:
 
 - 🤖 **AI/LLM integration** — transcription and voice pipelines, RAG, agent tooling
 - 🌐 **Modern web apps** — React, Next.js, full-stack SaaS
+- 🗂️ **Custom CRMs** — pulling leads out of WhatsApp, email and Excel into one pipeline with follow-up
 - 🔄 **Business automation** — turning manual, repetitive workflows into software
 - 🎨 **Full-stack with a UI/UX eye** — shadcn/ui, Tailwind, Figma-to-code
 
